@@ -1,0 +1,49 @@
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/epg.xml"
+
+############################
+# 📍 CÓRDOBA
+############################
+
+#EXTINF:-1 tvg-logo="https://iptv-org.github.io/logos/ar/canal-doce-cordoba.png" group-title="Córdoba",Canal Doce Córdoba
+https://iptv-org.github.io/channels/ar/CanalDoceCordoba.m3u8
+
+#EXTINF:-1 tvg-logo="https://iptv-org.github.io/logos/ar/telefe-cordoba.png" group-title="Córdoba",Telefe Córdoba
+https://iptv-org.github.io/channels/ar/TelefeCordoba.m3u8
+
+#EXTINF:-1 tvg-logo="https://iptv-org.github.io/logos/ar/canal-10-cordoba.png" group-title="Córdoba",Canal 10 Córdoba
+https://iptv-org.github.io/channels/ar/Canal10Cordoba.m3u8
+
+
+############################
+# 🇦🇷 NACIONALES
+############################
+
+#EXTINF:-1 tvg-logo="https://iptv-org.github.io/logos/ar/el-trece.png" group-title="Nacionales",El Trece
+https://iptv-org.github.io/channels/ar/ElTrece.m3u8
+
+#EXTINF:-1 tvg-logo="https://iptv-org.github.io/logos/ar/telefe.png" group-title="Nacionales",Telefe
+https://iptv-org.github.io/channels/ar/Telefe.m3u8
+
+
+############################
+# 📰 NOTICIAS
+############################
+
+#EXTINF:-1 tvg-logo="https://iptv-org.github.io/logos/ar/c5n.png" group-title="Noticias",C5N
+https://iptv-org.github.io/channels/ar/C5N.m3u8
+
+#EXTINF:-1 tvg-logo="https://iptv-org.github.io/logos/ar/tn.png" group-title="Noticias",TN
+https://iptv-org.github.io/channels/ar/TN.m3u8
+
+#EXTINF:-1 tvg-logo="https://iptv-org.github.io/logos/ar/la-nacion-mas.png" group-title="Noticias",La Nación +
+https://iptv-org.github.io/channels/ar/LaNacionMas.m3u8
+
+#EXTINF:-1 tvg-logo="https://iptv-org.github.io/logos/ar/canal-26.png" group-title="Noticias",Canal 26
+https://iptv-org.github.io/channels/ar/Canal26.m3u8
+
+
+############################
+# 🏟️ DEPORTES
+############################
+
+#EXTINF:-1 tvg-logo="https://iptv-org.github.io/logos/ar/tnt-spo
